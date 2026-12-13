@@ -16,7 +16,6 @@ We write native desktop apps and developer tools, mostly in Rust, most of them o
 | | |
 |---|---|
 | [**jig**](https://github.com/RAGTUX-COM/jig) | A command runner with typed parameters: flags, help, completion, prompts and a web form from one recipe signature. [jig.ragtux.com](https://jig.ragtux.com) |
-| [**kip**](https://github.com/RAGTUX-COM/kip) | [Pikchr](https://pikchr.org/) diagrams in Typst, rendered as SVG. |
 
 Security problems go to **security@ragtux.com** or to the repository's private
 vulnerability reporting, never to a public issue. Everything else: [ragtux.com](https://ragtux.com).
