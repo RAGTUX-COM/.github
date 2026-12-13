@@ -1,0 +1,61 @@
+name: Bug report
+description: Something does not work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A security problem goes to the repository's *Security* tab (**Report a vulnerability**) or to security@ragtux.com, never to a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The steps, and a small file or vault that shows it if you can share one.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: The release (e.g. v0.8.0), or the commit you built from.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Browser
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: platform-details
+    attributes:
+      label: Platform details
+      description: OS version, desktop or compositor on Linux, CPU or GPU if it may matter.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or output
+      render: text
